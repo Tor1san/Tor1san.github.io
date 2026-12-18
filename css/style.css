@@ -79,7 +79,7 @@ main { max-width: 960px; margin: 0 auto; padding: 0 16px 48px; }
 .profile__name { font-size: 1.8rem; font-weight: 800; margin: 0 0 6px; }
 .profile__kana { font-size: .9rem; color: var(--muted); margin-left: 10px; font-weight: 400; }
 .profile__bio { margin: 8px 0 0; }
-.profile__facts { display: grid; grid-template-columns: auto 1fr; gap: 2px 14px; margin: 14px 0 0; font-size: .9rem; }
+.profile__facts { display: grid; grid-template-columns: auto 1fr; gap: 4px 16px; margin: 16px 0 0; font-size: 1.05rem; }
 .profile__facts dt { font-weight: 800; color: var(--pink); }
 .profile__facts dd { margin: 0; }
 .profile__facts a { color: #167f93; font-weight: 700; }

@@ -2,16 +2,31 @@
   "name": "Torisan",
   "kana": "トリさん",
   "icon": "images/icon.webp",
-  "tags": ["DJ", "VRChat"],
-  "genres": ["Frenchcore", "Uptempo Hardcore", "Hyperflip", "J-core"],
+  "tags": [],
+  "genres": [
+    "Frenchcore",
+    "Uptempo Hardcore",
+    "Hyperflip",
+    "J-core"
+  ],
   "bio": [
     "VRChat / Real で DJ やっています！！",
     "I Love Milfy ドパガキ～♡",
     "出演依頼お待ちしております、X の DM まで！"
   ],
   "facts": [
-    { "label": "DJ", "value": "2024/7 ～" },
-    { "label": "VRChat", "value": "2023/9 ～" },
-    { "label": "主催", "value": "CLUB OWL", "url": "https://x.com/ClubOwl134850" }
+    {
+      "label": "DJ",
+      "value": "2024/7 ～"
+    },
+    {
+      "label": "VRChat",
+      "value": "2023/9 ～"
+    },
+    {
+      "label": "主催",
+      "value": "CLUB OWL",
+      "url": "https://x.com/ClubOwl134850"
+    }
   ]
 }
