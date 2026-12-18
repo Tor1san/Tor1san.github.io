@@ -156,3 +156,11 @@ a.event__name { text-decoration-color: var(--aqua); }
   * { animation: none !important; transition: none !important; }
   .section { opacity: 1; transform: none; }
 }
+
+/* イベント「もっと見る」 */
+.events__more {
+  display: block; margin: 16px auto 0; font: inherit; font-weight: 800; cursor: pointer;
+  border: 0; border-radius: 999px; padding: 8px 24px; color: #fff;
+  background: linear-gradient(90deg, var(--pink), var(--aqua));
+}
+.events__more[hidden] { display: none; }

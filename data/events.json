@@ -1,12 +1,566 @@
 {
   "categories": [
-    { "key": "real", "label": "Real" },
-    { "key": "vrc",  "label": "VRC / Stream" }
+    {
+      "key": "real",
+      "label": "Real"
+    },
+    {
+      "key": "vrc",
+      "label": "VRC / Stream"
+    }
   ],
   "events": [
-    { "category": "real", "date": "2026-11-01", "name": "イベント名（サンプル）", "venue": "会場名 / 都市", "url": "", "note": "" },
-    { "category": "real", "date": "2026-06-15", "name": "イベント名（サンプル）", "venue": "会場名 / 都市", "url": "", "note": "" },
-    { "category": "vrc",  "date": "2026-12-05", "name": "イベント名（サンプル）", "venue": "VRChat ワールド名", "url": "", "note": "" },
-    { "category": "vrc",  "date": "2026-09-20", "name": "イベント名（サンプル）", "venue": "YouTube Live", "url": "", "note": "" }
+    {
+      "category": "vrc",
+      "date": "2026-12-18",
+      "name": "Club Riddle EP73",
+      "venue": "VRChat",
+      "url": "",
+      "note": ""
+    },
+    {
+      "category": "vrc",
+      "date": "2026-12-17",
+      "name": "夜中でも音楽が聴きたい 第72回",
+      "venue": "VRChat",
+      "url": "",
+      "note": ""
+    },
+    {
+      "category": "vrc",
+      "date": "2026-12-11",
+      "name": "CLUB OWL 2nd Anniversary in VR（ep25）",
+      "venue": "VRChat",
+      "url": "",
+      "note": ""
+    },
+    {
+      "category": "real",
+      "date": "2026-12-05",
+      "name": "CLUB OWL 2nd Anniversary In Real",
+      "venue": "club JB'S",
+      "url": "",
+      "note": ""
+    },
+    {
+      "category": "vrc",
+      "date": "2026-11-30",
+      "name": "SYNC DIVE CLUB Vol.24 DnB Vol.14",
+      "venue": "VRChat",
+      "url": "",
+      "note": ""
+    },
+    {
+      "category": "vrc",
+      "date": "2026-11-24",
+      "name": "Quest Dance party Club No.285",
+      "venue": "VRChat",
+      "url": "",
+      "note": ""
+    },
+    {
+      "category": "vrc",
+      "date": "2026-11-07",
+      "name": "CLUB07 EP.70",
+      "venue": "VRChat",
+      "url": "",
+      "note": ""
+    },
+    {
+      "category": "vrc",
+      "date": "2026-10-30",
+      "name": "CLUB OWL ep23",
+      "venue": "VRChat",
+      "url": "",
+      "note": ""
+    },
+    {
+      "category": "vrc",
+      "date": "2026-10-17",
+      "name": "RAVE FACTORY × CLUB OWL HARDCORE NIGHT #1",
+      "venue": "VRChat",
+      "url": "",
+      "note": ""
+    },
+    {
+      "category": "real",
+      "date": "2026-10-10",
+      "name": "UNWelcomeZ 4周年",
+      "venue": "台北",
+      "url": "",
+      "note": ""
+    },
+    {
+      "category": "vrc",
+      "date": "2026-09-25",
+      "name": "Prisma VRC EVENT #01",
+      "venue": "VRChat",
+      "url": "",
+      "note": ""
+    },
+    {
+      "category": "vrc",
+      "date": "2026-08-21",
+      "name": "CLUB OWL ep21",
+      "venue": "VRChat",
+      "url": "",
+      "note": ""
+    },
+    {
+      "category": "real",
+      "date": "2026-07-11",
+      "name": "CLUB OWL × EXTREME In Real",
+      "venue": "中野heavysick ZERO",
+      "url": "",
+      "note": ""
+    },
+    {
+      "category": "vrc",
+      "date": "2026-07-04",
+      "name": "私の音だってエモいもん！ vol.10",
+      "venue": "Youtube",
+      "url": "",
+      "note": ""
+    },
+    {
+      "category": "vrc",
+      "date": "2026-07-03",
+      "name": "CLUB OWL ep20",
+      "venue": "VRChat",
+      "url": "",
+      "note": ""
+    },
+    {
+      "category": "real",
+      "date": "2026-06-27",
+      "name": "Gemeinschaft of Hardcore（GoH2026）",
+      "venue": "中野heavysick ZERO",
+      "url": "",
+      "note": ""
+    },
+    {
+      "category": "vrc",
+      "date": "2026-06-05",
+      "name": "CLUB OWL ep19（1.5周年）",
+      "venue": "VRChat",
+      "url": "",
+      "note": ""
+    },
+    {
+      "category": "vrc",
+      "date": "2026-05-18",
+      "name": "SYNC DIVE CLUB DnB Vol.06",
+      "venue": "VRChat",
+      "url": "",
+      "note": ""
+    },
+    {
+      "category": "vrc",
+      "date": "2026-05-15",
+      "name": "CLUB OWL ep18",
+      "venue": "VRChat",
+      "url": "",
+      "note": ""
+    },
+    {
+      "category": "vrc",
+      "date": "2026-04-18",
+      "name": "CLUB07 EP57",
+      "venue": "VRChat",
+      "url": "",
+      "note": ""
+    },
+    {
+      "category": "vrc",
+      "date": "2026-04-03",
+      "name": "よぼよぼエイプリルフールMIX（クラブよちよち）",
+      "venue": "VRChat",
+      "url": "",
+      "note": ""
+    },
+    {
+      "category": "vrc",
+      "date": "2026-03-28",
+      "name": "UNWPA Vol.15: CLUB OWL x UNWZ",
+      "venue": "VRChat",
+      "url": "",
+      "note": ""
+    },
+    {
+      "category": "vrc",
+      "date": "2026-03-10",
+      "name": "Club Kowloon Vol.29",
+      "venue": "VRChat",
+      "url": "",
+      "note": ""
+    },
+    {
+      "category": "vrc",
+      "date": "2026-02-06",
+      "name": "Bar PinkRose × CLUB OWL",
+      "venue": "VRChat",
+      "url": "",
+      "note": ""
+    },
+    {
+      "category": "vrc",
+      "date": "2026-01-30",
+      "name": "CLUB OWL × EXTREME",
+      "venue": "VRChat",
+      "url": "",
+      "note": ""
+    },
+    {
+      "category": "real",
+      "date": "2026-01-25",
+      "name": "8 ROUND RAVERS",
+      "venue": "MIRAI NAGOYA",
+      "url": "",
+      "note": ""
+    },
+    {
+      "category": "vrc",
+      "date": "2026-01-24",
+      "name": "XOMET GLOOM EP.21",
+      "venue": "VRChat",
+      "url": "",
+      "note": ""
+    },
+    {
+      "category": "vrc",
+      "date": "2025-12-20",
+      "name": "CLUB07 French Festival",
+      "venue": "VRChat",
+      "url": "",
+      "note": ""
+    },
+    {
+      "category": "vrc",
+      "date": "2025-12-12",
+      "name": "CLUB OWL 1st Anniversary in VR",
+      "venue": "VRChat",
+      "url": "",
+      "note": ""
+    },
+    {
+      "category": "real",
+      "date": "2025-12-06",
+      "name": "CLUB OWL 1st Anniversary In Real",
+      "venue": "MIRAI NAGOYA",
+      "url": "",
+      "note": ""
+    },
+    {
+      "category": "vrc",
+      "date": "2025-11-29",
+      "name": "Initium:alter vol.2",
+      "venue": "VRChat",
+      "url": "",
+      "note": ""
+    },
+    {
+      "category": "vrc",
+      "date": "2025-11-18",
+      "name": "THROB Vol.06",
+      "venue": "VRChat",
+      "url": "",
+      "note": ""
+    },
+    {
+      "category": "vrc",
+      "date": "2025-11-01",
+      "name": "CLUB07 EP.47",
+      "venue": "VRChat",
+      "url": "",
+      "note": ""
+    },
+    {
+      "category": "vrc",
+      "date": "2025-10-27",
+      "name": "EXCEED 〜Hardcore vs Hardstyle〜",
+      "venue": "VRChat",
+      "url": "",
+      "note": ""
+    },
+    {
+      "category": "real",
+      "date": "2025-10-25",
+      "name": "Under TwentyFive",
+      "venue": "MIRAI NAGOYA",
+      "url": "",
+      "note": ""
+    },
+    {
+      "category": "vrc",
+      "date": "2025-10-17",
+      "name": "CLUB OWL ep11",
+      "venue": "VRChat",
+      "url": "",
+      "note": ""
+    },
+    {
+      "category": "vrc",
+      "date": "2025-10-15",
+      "name": "Club GoH Vol.4",
+      "venue": "VRChat",
+      "url": "",
+      "note": ""
+    },
+    {
+      "category": "real",
+      "date": "2025-10-11",
+      "name": "BLUE SKY WORKOUT Vol.9",
+      "venue": "六本木CUBE",
+      "url": "",
+      "note": ""
+    },
+    {
+      "category": "vrc",
+      "date": "2025-10-08",
+      "name": "EXTREME vol.23",
+      "venue": "VRChat",
+      "url": "",
+      "note": ""
+    },
+    {
+      "category": "vrc",
+      "date": "2025-09-19",
+      "name": "CLUB OWL ep10",
+      "venue": "VRChat",
+      "url": "",
+      "note": ""
+    },
+    {
+      "category": "vrc",
+      "date": "2025-09-03",
+      "name": "GloomyGothMetaverse",
+      "venue": "VRChat",
+      "url": "",
+      "note": ""
+    },
+    {
+      "category": "vrc",
+      "date": "2025-08-25",
+      "name": "ARCANE × CLUB OWL",
+      "venue": "VRChat",
+      "url": "",
+      "note": ""
+    },
+    {
+      "category": "vrc",
+      "date": "2025-08-15",
+      "name": "CLUB OWL ep9",
+      "venue": "VRChat",
+      "url": "",
+      "note": ""
+    },
+    {
+      "category": "vrc",
+      "date": "2025-07-25",
+      "name": "ClubAT Vol.19",
+      "venue": "VRChat",
+      "url": "",
+      "note": ""
+    },
+    {
+      "category": "vrc",
+      "date": "2025-07-12",
+      "name": "We are harmonys!! vol.55",
+      "venue": "VRChat",
+      "url": "",
+      "note": ""
+    },
+    {
+      "category": "vrc",
+      "date": "2025-07-04",
+      "name": "CLUB 07 × CLUB OWL",
+      "venue": "VRChat",
+      "url": "",
+      "note": ""
+    },
+    {
+      "category": "vrc",
+      "date": "2025-06-20",
+      "name": "CLUB OWL ep7",
+      "venue": "VRChat",
+      "url": "",
+      "note": ""
+    },
+    {
+      "category": "vrc",
+      "date": "2025-06-16",
+      "name": "月曜から夜ふかし",
+      "venue": "VRChat",
+      "url": "",
+      "note": ""
+    },
+    {
+      "category": "vrc",
+      "date": "2025-06-11",
+      "name": "Club Kowloon ~Frenchcore Only~",
+      "venue": "VRChat",
+      "url": "",
+      "note": ""
+    },
+    {
+      "category": "real",
+      "date": "2025-06-07",
+      "name": "CLUB OWL In Real",
+      "venue": "MIRAI NAGOYA",
+      "url": "",
+      "note": ""
+    },
+    {
+      "category": "vrc",
+      "date": "2025-05-23",
+      "name": "muglow meltdown",
+      "venue": "VRChat",
+      "url": "",
+      "note": ""
+    },
+    {
+      "category": "real",
+      "date": "2025-05-16",
+      "name": "LIVER ЯAVE vol.4",
+      "venue": "SOUND BAR 雨のワルツ",
+      "url": "",
+      "note": ""
+    },
+    {
+      "category": "vrc",
+      "date": "2025-05-09",
+      "name": "RIOTCORE Vol.10",
+      "venue": "VRChat",
+      "url": "",
+      "note": ""
+    },
+    {
+      "category": "vrc",
+      "date": "2025-04-15",
+      "name": "ARCANE 第29回",
+      "venue": "VRChat",
+      "url": "",
+      "note": ""
+    },
+    {
+      "category": "real",
+      "date": "2025-04-13",
+      "name": "Sound Modify（DJ練習会）",
+      "venue": "MIRAI NAGOYA",
+      "url": "",
+      "note": ""
+    },
+    {
+      "category": "vrc",
+      "date": "2025-04-13",
+      "name": "TANO*C ONLY!（CLUB OWL回）",
+      "venue": "VRChat",
+      "url": "",
+      "note": ""
+    },
+    {
+      "category": "vrc",
+      "date": "2025-03-28",
+      "name": "CLUB UNDERHOLE No.2",
+      "venue": "VRChat",
+      "url": "",
+      "note": ""
+    },
+    {
+      "category": "vrc",
+      "date": "2025-03-07",
+      "name": "CLUB OWL ep4",
+      "venue": "VRChat",
+      "url": "",
+      "note": ""
+    },
+    {
+      "category": "vrc",
+      "date": "2025-01-28",
+      "name": "BreakBeat Bash #4",
+      "venue": "VRChat",
+      "url": "",
+      "note": ""
+    },
+    {
+      "category": "vrc",
+      "date": "2025-01-11",
+      "name": "CLUB07 第23回",
+      "venue": "VRChat",
+      "url": "",
+      "note": ""
+    },
+    {
+      "category": "vrc",
+      "date": "2024-12-13",
+      "name": "TRIP TO METAVERSE Ⅸ",
+      "venue": "VRChat",
+      "url": "",
+      "note": ""
+    },
+    {
+      "category": "vrc",
+      "date": "2024-12-06",
+      "name": "CLUB OWL ep1",
+      "venue": "VRChat",
+      "url": "",
+      "note": ""
+    },
+    {
+      "category": "vrc",
+      "date": "2024-11-23",
+      "name": "XOMET GLOOM #9",
+      "venue": "VRChat",
+      "url": "",
+      "note": ""
+    },
+    {
+      "category": "vrc",
+      "date": "2024-10-27",
+      "name": "誕生日イベント",
+      "venue": "VRChat",
+      "url": "",
+      "note": ""
+    },
+    {
+      "category": "vrc",
+      "date": "2024-10-19",
+      "name": "Extreme Beat Festival Resistance",
+      "venue": "VRChat",
+      "url": "",
+      "note": ""
+    },
+    {
+      "category": "vrc",
+      "date": "2024-10-12",
+      "name": "CLUB07 第16回",
+      "venue": "VRChat",
+      "url": "",
+      "note": ""
+    },
+    {
+      "category": "vrc",
+      "date": "2024-10-01",
+      "name": "ARCANE",
+      "venue": "VRChat",
+      "url": "",
+      "note": ""
+    },
+    {
+      "category": "vrc",
+      "date": "2024-09-06",
+      "name": "CLUB YOHIRA 特別イベント",
+      "venue": "VRChat",
+      "url": "",
+      "note": ""
+    },
+    {
+      "category": "vrc",
+      "date": "2024-08-22",
+      "name": "DJなんもわからん ep129",
+      "venue": "VRChat",
+      "url": "",
+      "note": ""
+    }
   ]
 }
