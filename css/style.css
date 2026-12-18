@@ -253,3 +253,4 @@ body.is-loading { overflow: hidden; }
 .contact { text-align: center; padding: 32px 24px; }
 .contact p { margin: 0 0 6px; }
 .contact__btn { margin-top: 16px; }
+.hero__catch:empty, .hero__sub:empty, .hero__label:empty { display: none; }
