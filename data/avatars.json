@@ -1,0 +1,22 @@
+[
+  {
+    "name": "キャンディ",
+    "image": "images/avatars/candy.webp"
+  },
+  {
+    "name": "セーラー",
+    "image": "images/avatars/sailor.webp"
+  },
+  {
+    "name": "ウサギさん",
+    "image": "images/avatars/usagi.webp"
+  },
+  {
+    "name": "ヴァンプ",
+    "image": "images/avatars/vamp.webp"
+  },
+  {
+    "name": "デビキュート",
+    "image": "images/avatars/devicute.webp"
+  }
+]

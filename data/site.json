@@ -1,0 +1,12 @@
+{
+  "title": "TORISAN | DJ / VRChat",
+  "description": "DJ・VRChatで活動する TORISAN の自己紹介サイト",
+  "logo": "images/logo.webp",
+  "footer": "© TORISAN",
+  "sections": [
+    { "id": "profile", "type": "profile", "title": "Profile", "data": "data/profile.json" },
+    { "id": "links",   "type": "links",   "title": "Links",   "data": "data/links.json" },
+    { "id": "avatars", "type": "avatars", "title": "Avatars", "data": "data/avatars.json" },
+    { "id": "events",  "type": "events",  "title": "Events",  "data": "data/events.json" }
+  ]
+}

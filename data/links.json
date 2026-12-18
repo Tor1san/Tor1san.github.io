@@ -1,0 +1,6 @@
+[
+  { "service": "x",        "label": "X",        "handle": "@your_id",       "url": "https://x.com/your_id" },
+  { "service": "vrchat",   "label": "VRChat",   "handle": "TORISAN",        "url": "https://vrchat.com/home/user/usr_xxxxxxxx" },
+  { "service": "mixcloud", "label": "Mixcloud", "handle": "your_id",        "url": "https://www.mixcloud.com/your_id/" },
+  { "service": "youtube",  "label": "YouTube",  "handle": "@your_channel",  "url": "https://www.youtube.com/@your_channel" }
+]

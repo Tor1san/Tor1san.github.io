@@ -1,0 +1,12 @@
+{
+  "categories": [
+    { "key": "real", "label": "Real" },
+    { "key": "vrc",  "label": "VRC / Stream" }
+  ],
+  "events": [
+    { "category": "real", "date": "2026-11-01", "name": "イベント名（サンプル）", "venue": "会場名 / 都市", "url": "", "note": "" },
+    { "category": "real", "date": "2026-06-15", "name": "イベント名（サンプル）", "venue": "会場名 / 都市", "url": "", "note": "" },
+    { "category": "vrc",  "date": "2026-12-05", "name": "イベント名（サンプル）", "venue": "VRChat ワールド名", "url": "", "note": "" },
+    { "category": "vrc",  "date": "2026-09-20", "name": "イベント名（サンプル）", "venue": "YouTube Live", "url": "", "note": "" }
+  ]
+}
