@@ -7,6 +7,11 @@ window.Sections.profile = function (p) {
       h('p', { class: 'profile__name' }, p.name || '', p.kana && h('span', { class: 'profile__kana' }, p.kana)),
       h('div', { class: 'chips' }, (p.tags || []).map(t => h('span', { class: 'chip chip--pink' }, t))),
       (p.bio || []).map(line => h('p', { class: 'profile__bio' }, line)),
+      p.facts && p.facts.length && h('dl', { class: 'profile__facts' },
+        p.facts.map(f => [
+          h('dt', {}, f.label),
+          h('dd', {}, f.url ? h('a', { href: f.url, target: '_blank', rel: 'noopener' }, f.value) : f.value)
+        ])),
       p.genres && p.genres.length && h('div', { class: 'profile__genres' },
         h('span', { class: 'label' }, 'Genre'),
         h('div', { class: 'chips' }, p.genres.map(g => h('span', { class: 'chip' }, g))))

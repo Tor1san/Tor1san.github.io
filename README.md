@@ -1,4 +1,4 @@
-# TORISAN 自己紹介サイト
+# Torisan 自己紹介サイト
 
 GitHub Pages でそのまま公開できる静的サイトです（ビルド不要）。
 
@@ -9,7 +9,7 @@ GitHub Pages でそのまま公開できる静的サイトです（ビルド不�
 | ファイル | 内容 |
 |---|---|
 | `data/site.json` | サイト名、ロゴ、フッター、**セクションの並び順** |
-| `data/profile.json` | 名前、アイコン画像、タグ、ジャンル、自己紹介文 |
+| `data/profile.json` | 名前、アイコン画像、タグ、ジャンル、自己紹介文、活動歴（facts） |
 | `data/links.json` | X / VRChat / Mixcloud / YouTube のリンク |
 | `data/avatars.json` | アバター写真（`name` は画像の代替テキスト、`image` は画像パス） |
 | `data/events.json` | 出演イベント。`category` を `"real"` か `"vrc"` にすると自動でタブに振り分け（日付の新しい順に自動で並びます） |

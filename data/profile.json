@@ -1,11 +1,17 @@
 {
-  "name": "TORISAN",
-  "kana": "とりさん",
-  "icon": "images/avatars/candy.webp",
+  "name": "Torisan",
+  "kana": "トリさん",
+  "icon": "images/icon.webp",
   "tags": ["DJ", "VRChat"],
-  "genres": ["ジャンル1", "ジャンル2", "ジャンル3"],
+  "genres": ["Frenchcore", "Uptempo Hardcore", "Hyperflip", "J-core"],
   "bio": [
-    "ここに自己紹介文を書きます。（例：VRChat と現実のクラブの両方で DJ をしています。）",
-    "改行したい場合は、この配列に文を追加してください。"
+    "VRChat / Real で DJ やっています！！",
+    "I Love Milfy ドパガキ～♡",
+    "出演依頼お待ちしております、X の DM まで！"
+  ],
+  "facts": [
+    { "label": "DJ", "value": "2024/7 ～" },
+    { "label": "VRChat", "value": "2023/9 ～" },
+    { "label": "主催", "value": "CLUB OWL", "url": "https://x.com/ClubOwl134850" }
   ]
 }

@@ -1,6 +1,6 @@
 [
-  { "service": "x",        "label": "X",        "handle": "@your_id",       "url": "https://x.com/your_id" },
-  { "service": "vrchat",   "label": "VRChat",   "handle": "TORISAN",        "url": "https://vrchat.com/home/user/usr_xxxxxxxx" },
-  { "service": "mixcloud", "label": "Mixcloud", "handle": "your_id",        "url": "https://www.mixcloud.com/your_id/" },
-  { "service": "youtube",  "label": "YouTube",  "handle": "@your_channel",  "url": "https://www.youtube.com/@your_channel" }
+  { "service": "x",        "label": "X",        "handle": "@Th0r1um_t0r1", "url": "https://x.com/Th0r1um_t0r1" },
+  { "service": "vrchat",   "label": "VRChat",   "handle": "Torisan",       "url": "https://vrchat.com/home/user/usr_78608c22-6105-43bd-9b23-0cde01762f93" },
+  { "service": "mixcloud", "label": "Mixcloud", "handle": "T0r1san",       "url": "https://www.mixcloud.com/T0r1san/" },
+  { "service": "youtube",  "label": "YouTube",  "handle": "@Th0r1um_t0r1", "url": "https://www.youtube.com/@Th0r1um_t0r1" }
 ]
