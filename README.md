@@ -8,11 +8,12 @@ GitHub Pages でそのまま公開できる静的サイトです。
 
 | ファイル | 内容 |
 |---|---|
-| `data/site.json` | サイト名、ロゴ、フッター、**セクションの並び順** |
+| `data/site.json` | サイト名、ロゴ、フッター、トップのキャッチコピー・ボタン（`hero`）、**セクションの並び順と見出し** |
+| `data/contact.json` | 出演依頼セクションの文章とボタン |
 | `data/profile.json` | 名前、アイコン画像、タグ、ジャンル、自己紹介文、活動歴（facts） |
 | `data/links.json` | X / VRChat / Mixcloud / YouTube のリンク |
 | `data/avatars.json` | **自動生成**（素材フォルダから） |
-| `data/events.json` | **自動生成**（出演イベント.xlsx から） |
+| `data/events.json` | **自動生成**（出演イベント.xlsx から）。今日以降の日付は「Next Gig」、過去は「History」に自動で振り分け |
 
 JSON の注意: 文字列は `"` で囲む、項目の間は `,` で区切る、最後の項目の後ろに `,` を付けない。
 

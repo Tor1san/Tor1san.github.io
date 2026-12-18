@@ -3,30 +3,22 @@
   "description": "VRChat / Real で活動する DJ Torisan（トリさん）の自己紹介サイト",
   "logo": "images/logo.webp",
   "footer": "© Torisan",
+  "hero": {
+    "label": "DJ / VRChat",
+    "catch": "VRChat も Real も、ぶち上げます。",
+    "sub": "Frenchcore / Uptempo Hardcore / Hyperflip / J-core",
+    "buttons": [
+      { "label": "Profile", "href": "#profile" },
+      { "label": "Next Gig", "href": "#upcoming" },
+      { "label": "出演依頼", "href": "#contact", "accent": true }
+    ]
+  },
   "sections": [
-    {
-      "id": "profile",
-      "type": "profile",
-      "title": "Profile",
-      "data": "data/profile.json"
-    },
-    {
-      "id": "links",
-      "type": "links",
-      "title": "Links",
-      "data": "data/links.json"
-    },
-    {
-      "id": "avatars",
-      "type": "avatars",
-      "title": "Avatars",
-      "data": "data/avatars.json"
-    },
-    {
-      "id": "events",
-      "type": "events",
-      "title": "Events",
-      "data": "data/events.json"
-    }
+    { "id": "profile",  "type": "profile",  "title": "Profile",  "sub": "わたしについて", "data": "data/profile.json" },
+    { "id": "upcoming", "type": "upcoming", "title": "Next Gig", "sub": "これからの出演", "data": "data/events.json" },
+    { "id": "links",    "type": "links",    "title": "Links",    "sub": "SNS・配信",     "data": "data/links.json" },
+    { "id": "avatars",  "type": "avatars",  "title": "Avatars",  "sub": "VRChat のすがた", "data": "data/avatars.json" },
+    { "id": "events",   "type": "events",   "title": "History",  "sub": "これまでの出演", "data": "data/events.json" },
+    { "id": "contact",  "type": "contact",  "title": "Contact",  "sub": "出演依頼",       "data": "data/contact.json" }
   ]
 }

@@ -56,13 +56,27 @@ async function init() {
   if (site.logo) document.getElementById('logo').src = site.logo;
   document.getElementById('footer').textContent = site.footer || '';
 
+  // トップ
+  const hero = site.hero || {};
+  document.getElementById('heroLabel').textContent = hero.label || '';
+  document.getElementById('heroCatch').textContent = hero.catch || '';
+  document.getElementById('heroSub').textContent = hero.sub || '';
+  document.getElementById('heroButtons').append(...(hero.buttons || []).map(b =>
+    h('a', { class: `btn${b.accent ? ' btn--accent' : ''}`, href: b.href }, b.label)));
+
+  let no = 0;
+
   for (const sec of site.sections || []) {
     if (sec.hidden) continue;
     const render = window.Sections[sec.type];
     if (!render) { console.warn(`未登録のセクション type: ${sec.type}`); continue; }
 
+    const num = String(no++).padStart(2, '0'); // 00, 01, 02 ... の番号を自動で付けます
     const section = h('section', { id: sec.id, class: `section section--${sec.type}` },
-      h('h2', { class: 'section__title' }, sec.title || ''));
+      h('div', { class: 'section__head' },
+        h('span', { class: 'section__num' }, num),
+        h('h2', { class: 'section__title' }, sec.title || ''),
+        sec.sub && h('span', { class: 'section__sub' }, sec.sub)));
     main.append(section);
     nav.append(h('a', { href: `#${sec.id}` }, sec.title || sec.id));
 

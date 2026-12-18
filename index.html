@@ -25,10 +25,17 @@
   </div>
   <div class="bg" aria-hidden="true"></div>
 
-  <header class="hero">
-    <img id="logo" class="hero__logo" src="images/logo.webp" alt="Torisan">
-  </header>
   <nav id="nav" class="nav"></nav>
+
+  <!-- トップ（文言・ボタンは data/site.json の "hero" で編集） -->
+  <header class="hero">
+    <p id="heroLabel" class="hero__label"></p>
+    <img id="logo" class="hero__logo" src="images/logo.webp" alt="Torisan">
+    <p id="heroCatch" class="hero__catch"></p>
+    <p id="heroSub" class="hero__sub"></p>
+    <div id="heroButtons" class="hero__buttons"></div>
+    <a class="hero__scroll" href="#profile" aria-label="下へスクロール">scroll</a>
+  </header>
 
   <!-- 各セクションは data/site.json の "sections" から自動で作られます -->
   <main id="main"></main>
@@ -41,6 +48,8 @@
   <script src="js/sections/links.js"></script>
   <script src="js/sections/avatars.js"></script>
   <script src="js/sections/events.js"></script>
+  <script src="js/sections/upcoming.js"></script>
+  <script src="js/sections/contact.js"></script>
   <script src="js/main.js"></script>
 </body>
 </html>

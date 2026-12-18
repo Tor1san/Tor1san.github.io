@@ -3,7 +3,9 @@
 window.Sections = window.Sections || {};
 window.Sections.events = function (data) {
   const PAGE = 5; // 最初に表示する件数
-  const events = [...(data.events || [])].sort((a, b) => (b.date || '').localeCompare(a.date || ''));
+  const today = new Date().toLocaleDateString('sv-SE');
+  const events = (data.events || []).filter(e => (e.date || '') < today); // 今日以降は「Next Gig」に表示
+  events.sort((a, b) => (b.date || '').localeCompare(a.date || ''));
   const fmt = d => (d || '').replace(/-/g, '.');
 
   const column = cat => {
