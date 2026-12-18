@@ -18,7 +18,7 @@ rem ---- 初回だけ: このフォルダを GitHub のリポジトリとつな�
 if not exist ".git" (
   echo 初回設定をしています...
   git init -q -b main
-  git remote add origin https://github.com/Tor1san/Tor1san.github.io.git
+  git remote add origin https://Tor1san@github.com/Tor1san/Tor1san.github.io.git
   git fetch -q origin main || goto :error
   git reset -q origin/main
   git checkout -q -- .github
