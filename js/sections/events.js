@@ -1,8 +1,8 @@
 // 出演イベント（data/events.json ← 出演イベント.xlsx から自動生成）
-// カテゴリ（Real / VRC・Stream）ごとに並べて表示。各リストは新しい順に PAGE 件まで表示し「もっと見る」で全件。
+// カテゴリ（Real / VRC・Stream）ごとに上下に並べて表示。各リストは新しい順に PAGE 件まで表示し「もっと見る」で全件。
 window.Sections = window.Sections || {};
 window.Sections.events = function (data) {
-  const PAGE = 10;
+  const PAGE = 5; // 最初に表示する件数
   const events = [...(data.events || [])].sort((a, b) => (b.date || '').localeCompare(a.date || ''));
   const fmt = d => (d || '').replace(/-/g, '.');
 

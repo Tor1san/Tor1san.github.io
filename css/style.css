@@ -123,7 +123,7 @@ main { max-width: 960px; margin: 0 auto; padding: 0 16px 48px; }
 @keyframes fade { from { opacity: 0; } }
 
 /* イベント */
-.events__grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 20px; align-items: stretch; }
+.events__grid { display: grid; gap: 20px; }
 .events__heading { margin: 0 0 8px; font-size: 1.2rem; font-weight: 800; display: flex; align-items: center; gap: 8px; }
 .events__heading::before { content: ""; width: 10px; height: 10px; border-radius: 50%; background: var(--pink); }
 .events__col--vrc .events__heading::before { background: var(--aqua); }
@@ -163,11 +163,28 @@ a.event__name { text-decoration-color: var(--aqua); }
 }
 .events__more[hidden] { display: none; }
 
-/* Real と VRC の行の高さをそろえる（長い名前は … で省略、マウスを乗せると全文） */
-.events__col { display: flex; flex-direction: column; }
-.events__col .events__more { margin-top: auto; padding-top: 8px; }
-.events__col .events { margin-bottom: 16px; }
-.event { align-items: center; height: 64px; }
-.event__body { min-width: 0; flex: 1; }
-.event__name, .event__venue { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-@media (max-width: 640px) { .event { height: auto; } }
+
+/* ローディング画面 */
+.loader {
+  position: fixed; inset: 0; z-index: 1000; display: grid; place-items: center;
+  background: #fff7fb; transition: opacity .6s ease, visibility .6s;
+}
+.loader::before {
+  content: ""; position: absolute; inset: 0;
+  background:
+    radial-gradient(40vmax 40vmax at 20% 20%, rgba(255, 95, 168, .25), transparent 60%),
+    radial-gradient(40vmax 40vmax at 80% 80%, rgba(79, 212, 236, .25), transparent 60%);
+}
+.loader.is-done { opacity: 0; visibility: hidden; }
+.loader__inner { position: relative; text-align: center; }
+.loader__logo { width: min(360px, 70vw); animation: loader-pop 1.2s ease-in-out infinite; }
+.loader__dots { display: flex; justify-content: center; gap: 10px; margin-top: 16px; }
+.loader__dots span {
+  width: 12px; height: 12px; border-radius: 50%; background: var(--pink);
+  animation: loader-dot 1s ease-in-out infinite;
+}
+.loader__dots span:nth-child(2) { background: var(--aqua); animation-delay: .15s; }
+.loader__dots span:nth-child(3) { animation-delay: .3s; }
+@keyframes loader-pop { 50% { transform: scale(1.05) rotate(-2deg); } }
+@keyframes loader-dot { 0%, 100% { transform: translateY(0); opacity: .5; } 50% { transform: translateY(-10px); opacity: 1; } }
+body.is-loading { overflow: hidden; }

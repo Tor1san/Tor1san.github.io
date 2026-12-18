@@ -27,6 +27,17 @@ async function loadJSON(path) {
   return res.json();
 }
 
+// ローディング画面を消す（最低 MIN_LOADING ミリ秒は表示）
+const MIN_LOADING = 1200;
+const loadStart = Date.now();
+function hideLoader() {
+  const wait = Math.max(0, MIN_LOADING - (Date.now() - loadStart));
+  setTimeout(() => {
+    document.getElementById('loader')?.classList.add('is-done');
+    document.body.classList.remove('is-loading');
+  }, wait);
+}
+
 async function init() {
   const main = document.getElementById('main');
   const nav = document.getElementById('nav');
@@ -37,6 +48,7 @@ async function init() {
     main.append(h('p', { class: 'error' },
       'データを読み込めませんでした。ローカルで確認する場合は README の「ローカルで確認する」を参照してください。'));
     console.error(e);
+    hideLoader();
     return;
   }
 
@@ -62,6 +74,14 @@ async function init() {
       console.error(e);
     }
   }
+
+  // 画像の読み込みも待ってからローディングを消す（最大 4 秒）
+  const imgs = [...document.images].filter(i => !i.complete && i.loading !== 'lazy');
+  await Promise.race([
+    Promise.all(imgs.map(i => new Promise(r => { i.onload = i.onerror = r; }))),
+    new Promise(r => setTimeout(r, 4000))
+  ]);
+  hideLoader();
 
   // スクロールでふわっと表示
   const io = new IntersectionObserver(entries => {
