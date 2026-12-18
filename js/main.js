@@ -53,6 +53,16 @@ async function init() {
   }
 
   if (site.title) document.title = site.title;
+
+  // Google Analytics（data/site.json の googleAnalyticsId に G-XXXX を入れると有効）
+  if (site.googleAnalyticsId) {
+    const id = site.googleAnalyticsId;
+    document.head.append(h('script', { async: true, src: `https://www.googletagmanager.com/gtag/js?id=${encodeURIComponent(id)}` }));
+    window.dataLayer = window.dataLayer || [];
+    window.gtag = function () { dataLayer.push(arguments); };
+    gtag('js', new Date());
+    gtag('config', id);
+  }
   if (site.logo) document.getElementById('logo').src = site.logo;
   document.getElementById('footer').textContent = site.footer || '';
 

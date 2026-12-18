@@ -3,6 +3,7 @@
   "description": "VRChat / Real で活動する DJ Torisan（トリさん）の自己紹介サイト",
   "logo": "images/logo.webp",
   "footer": "© Torisan",
+  "googleAnalyticsId": "",
   "hero": {
     "label": "DJ / VRChat",
     "catch": "",
