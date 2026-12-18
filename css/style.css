@@ -123,7 +123,7 @@ main { max-width: 960px; margin: 0 auto; padding: 0 16px 48px; }
 @keyframes fade { from { opacity: 0; } }
 
 /* イベント */
-.events__grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 20px; align-items: start; }
+.events__grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 20px; align-items: stretch; }
 .events__heading { margin: 0 0 8px; font-size: 1.2rem; font-weight: 800; display: flex; align-items: center; gap: 8px; }
 .events__heading::before { content: ""; width: 10px; height: 10px; border-radius: 50%; background: var(--pink); }
 .events__col--vrc .events__heading::before { background: var(--aqua); }
@@ -162,3 +162,12 @@ a.event__name { text-decoration-color: var(--aqua); }
   background: linear-gradient(90deg, var(--pink), var(--aqua));
 }
 .events__more[hidden] { display: none; }
+
+/* Real と VRC の行の高さをそろえる（長い名前は … で省略、マウスを乗せると全文） */
+.events__col { display: flex; flex-direction: column; }
+.events__col .events__more { margin-top: auto; padding-top: 8px; }
+.events__col .events { margin-bottom: 16px; }
+.event { align-items: center; height: 64px; }
+.event__body { min-width: 0; flex: 1; }
+.event__name, .event__venue { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+@media (max-width: 640px) { .event { height: auto; } }

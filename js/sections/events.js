@@ -16,9 +16,9 @@ window.Sections.events = function (data) {
         h('li', { class: 'event' },
           h('time', { class: 'event__date', datetime: e.date }, fmt(e.date)),
           h('div', { class: 'event__body' },
-            e.url ? h('a', { class: 'event__name', href: e.url, target: '_blank', rel: 'noopener' }, e.name)
-                  : h('span', { class: 'event__name' }, e.name),
-            e.venue && h('span', { class: 'event__venue' }, e.venue),
+            e.url ? h('a', { class: 'event__name', href: e.url, target: '_blank', rel: 'noopener', title: e.name }, e.name)
+                  : h('span', { class: 'event__name', title: e.name }, e.name),
+            e.venue && h('span', { class: 'event__venue', title: e.venue }, e.venue),
             e.note && h('span', { class: 'event__note' }, e.note)))));
       if (!items.length) list.append(h('li', { class: 'event event--empty' }, 'まだありません'));
       more.hidden = items.length <= PAGE;
