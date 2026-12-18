@@ -12,6 +12,14 @@
   "events": [
     {
       "category": "vrc",
+      "date": "2026-12-31",
+      "name": "FIRST LIGHT 2026-2027",
+      "venue": "VRChat",
+      "url": "",
+      "note": ""
+    },
+    {
+      "category": "vrc",
       "date": "2026-12-18",
       "name": "Club Riddle EP73",
       "venue": "VRChat",
@@ -118,7 +126,7 @@
       "category": "vrc",
       "date": "2026-07-04",
       "name": "私の音だってエモいもん！ vol.10",
-      "venue": "Youtube",
+      "venue": "VRChat",
       "url": "",
       "note": ""
     },
