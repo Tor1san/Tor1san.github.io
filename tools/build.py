@@ -6,7 +6,7 @@ GitHub に push すると GitHub Actions がこれを実行して公開します
       シート名「Real」→ Real タブ、それ以外（「VR」など）→ VRC / Stream タブ
       列: 日付 / イベント名 / 場所（任意で URL / 備考 列も使えます）
   - 素材/ の画像 → images/avatars/*.webp と data/avatars.json
-      下の AVATAR_EXCLUDE に書いたファイル（ロゴ・アイコン）以外がアバター写真になります
+      下の AVATAR_EXCLUDE に書いたファイル（ロゴ・アイコン）以外がアバター写真になり、ファイル名順に並びます
 """
 import hashlib, json, re
 from datetime import date, datetime
@@ -24,7 +24,6 @@ CATEGORIES = [{"key": "real", "label": "Real"}, {"key": "vrc", "label": "VRC / S
 
 AVATAR_DIR = ROOT / "素材"
 AVATAR_EXCLUDE = ["torisan_pink_aqua.png", "square_milfy.png"]   # アバター写真ではない画像
-AVATAR_ORDER = ["candy_milfy.png", "dress_milfy.png"]           # 先頭に並べたい写真（残りは名前順）
 AVATAR_OUT = ROOT / "images" / "avatars"
 IMAGE_EXT = {".png", ".jpg", ".jpeg", ".webp"}
 # =================
@@ -67,7 +66,8 @@ def build_events():
 def build_avatars():
     files = [p for p in AVATAR_DIR.iterdir()
              if p.suffix.lower() in IMAGE_EXT and p.name not in AVATAR_EXCLUDE]
-    files.sort(key=lambda p: (AVATAR_ORDER.index(p.name) if p.name in AVATAR_ORDER else len(AVATAR_ORDER), p.name))
+    # ファイル名順に並べる（大文字小文字は区別せず、数字は数値として比較: img2 < img10）
+    files.sort(key=lambda p: [int(t) if t.isdigit() else t.casefold() for t in re.split(r"(\d+)", p.name)])
     AVATAR_OUT.mkdir(parents=True, exist_ok=True)
     avatars = []
     for old in AVATAR_OUT.glob("*.webp"):
