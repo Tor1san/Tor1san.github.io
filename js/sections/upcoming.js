@@ -12,7 +12,7 @@ window.Sections.upcoming = function (data) {
     const d = new Date(e.date + 'T00:00:00');
     return h('article', { class: `card gig${i === 0 ? ' gig--next' : ''} gig--${e.category}` },
       h('div', { class: 'gig__date' },
-        h('span', { class: 'gig__md' }, `${d.getMonth() + 1}.${String(d.getDate()).padStart(2, '0')}`),
+        h('span', { class: 'gig__md' }, `${String(d.getMonth() + 1).padStart(2, '0')}/${String(d.getDate()).padStart(2, '0')}`),
         h('span', { class: 'gig__wd' }, `${d.getFullYear()} (${week[d.getDay()]})`)),
       h('div', { class: 'gig__body' },
         h('span', { class: 'gig__cat' }, e.date === today ? 'TODAY' : (labels[e.category] || '')),

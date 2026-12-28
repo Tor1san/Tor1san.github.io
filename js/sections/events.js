@@ -6,7 +6,7 @@ window.Sections.events = function (data) {
   const today = new Date().toLocaleDateString('sv-SE');
   const events = (data.events || []).filter(e => (e.date || '') < today); // 今日以降は「Next Gig」に表示
   events.sort((a, b) => (b.date || '').localeCompare(a.date || ''));
-  const fmt = d => (d || '').replace(/-/g, '.');
+  const fmt = d => (d || '').replace(/-/g, '/'); // 2026/01/09
 
   const column = cat => {
     const items = events.filter(e => e.category === cat.key);
