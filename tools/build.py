@@ -73,7 +73,7 @@ def build_avatars():
     for old in AVATAR_OUT.glob("*.webp"):
         old.unlink()
     for p in files:
-        out = AVATAR_OUT / (hashlib.md5(p.name.encode()).hexdigest()[:12] + ".webp")
+        out = AVATAR_OUT / (hashlib.md5(p.read_bytes()).hexdigest()[:12] + ".webp")  # 中身が変わると名前も変わる（古い画像のキャッシュ対策）
         im = Image.open(p)
         im.thumbnail((900, 1600))
         im.convert("RGB").save(out, quality=85)
