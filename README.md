@@ -47,4 +47,4 @@ JSON を読み込むため、`index.html` をダブルクリックで開くと�
 - 初回の実行時は GitHub へのログイン画面が出ます
 
 ### 毎日自動で公開する
-`自動公開を設定する.bat` を一度ダブルクリックすると、毎日 18:30（PCが起動しているとき）に `UpdateWeb.bat` が自動で実行されます。止めたいときは `StopAutoPublish.bat` をダブルクリックします（再開は `自動公開を設定する.bat` をもう一度実行）。
+`UpdateWebAuto.bat` を一度ダブルクリックすると、毎日 18:30（PCが起動しているとき）に `UpdateWeb.bat` が自動で実行されます。止めたいときは `StopAutoPublish.bat` をダブルクリックします（再開は `UpdateWebAuto.bat` をもう一度実行）。
