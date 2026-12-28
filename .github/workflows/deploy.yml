@@ -8,6 +8,7 @@ on:
 
 permissions:
   contents: read
+  actions: read
   pages: write
   id-token: write
 
@@ -34,6 +35,22 @@ jobs:
           cp -r index.html .nojekyll css js data images _site/
           # 更新がすぐ見えるよう、CSS/JS の読み込みに版番号を付ける（ブラウザの古いキャッシュ対策）
           sed -i -E "s#(href|src)=\"((css|js)/[^\"]+\.(css|js))\"#\1=\"\2?v=${GITHUB_SHA::7}\"#g" _site/index.html
+      # Pages の設定が「Deploy from a branch」のままでも正しく反映されるよう、
+      # 同じコミットの古い方式の公開（pages build and deployment）が終わるのを待ってから最後に公開する
+      - name: 古い方式の公開が終わるのを待つ
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          # 古い方式が動いていない（設定が GitHub Actions）なら、1分ほどで先に進む
+          for i in $(seq 1 40); do
+            runs=$(gh api "repos/${GITHUB_REPOSITORY}/actions/runs?head_sha=${GITHUB_SHA}&per_page=20" \
+              --jq '[.workflow_runs[] | select(.name == "pages build and deployment")]')
+            total=$(echo "$runs" | jq 'length')
+            pending=$(echo "$runs" | jq '[.[] | select(.status != "completed")] | length')
+            if [ "$total" != "0" ] && [ "$pending" = "0" ]; then echo "古い方式の公開が完了"; break; fi
+            if [ "$total" = "0" ] && [ "$i" -ge 4 ]; then echo "古い方式の公開はありません"; break; fi
+            echo "待機中... ($i)"; sleep 15
+          done
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
