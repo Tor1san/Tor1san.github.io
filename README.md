@@ -42,7 +42,7 @@ JSON を読み込むため、`index.html` をダブルクリックで開くと�
 リポジトリの Settings → Pages → Source を「GitHub Actions」にします。
 
 ## PCの変更を公開する
-フォルダ内の **`手動で更新する.bat` をダブルクリック**すると（`公開する.bat` も同じ。本体は `tools/publish.bat`）、変更（xlsx・素材・data など）をまとめて GitHub にアップロードし、1～2分でサイトに反映されます。
+フォルダ内の **`UpdateWeb.bat` をダブルクリック**すると（`公開する.bat` も同じ。本体は `tools/publish.bat`）、変更（xlsx・素材・data など）をまとめて GitHub にアップロードし、1～2分でサイトに反映されます。
 - 事前に [Git for Windows](https://git-scm.com/download/win) のインストールが必要です（初回だけ）
 - 初回の実行時は GitHub へのログイン画面が出ます
 
